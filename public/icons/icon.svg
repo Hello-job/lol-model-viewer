@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Image Prompt Reverse">
+  <rect width="128" height="128" rx="24" fill="#101418"/>
+  <path d="M28 88V40c0-6.6 5.4-12 12-12h48c6.6 0 12 5.4 12 12v48c0 6.6-5.4 12-12 12H40c-6.6 0-12-5.4-12-12Z" fill="#E8ECEF"/>
+  <path d="M40 80l13-15 10 11 11-16 14 20H40Z" fill="#2F6FED"/>
+  <circle cx="78" cy="49" r="8" fill="#F3B44E"/>
+  <path d="M32 108h64" stroke="#74D4B4" stroke-width="8" stroke-linecap="round"/>
+</svg>

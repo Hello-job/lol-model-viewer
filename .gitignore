@@ -1,0 +1,10 @@
+node_modules/
+dist/
+tmp/
+*.tsbuildinfo
+manifest.config.js
+manifest.config.d.ts
+vite.config.js
+vite.config.d.ts
+vitest.config.js
+vitest.config.d.ts
